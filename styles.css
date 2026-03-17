@@ -1,0 +1,19 @@
+body {
+    #boton {
+        background-color: black;
+        color: white;
+        font-family: 'Times New Roman', Times, serif;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    body {
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    transition: background-color 0.5s;
+    text-align: center;
+    margin-top: 50px;
+}
